@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalkulator Interaktif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="calc-wrap" role="application" aria-label="Kalkulator interaktif">
+    <div class="display" aria-live="polite">
+      <div class="expr" id="expression"></div>
+      <div class="out" id="output">0</div>
+    </div>
+
+    <div class="controls">
+      <!-- LEFT: history + memory -->
+      <div class="left-panel">
+
+        <div class="history" id="historyBox">
+          <h4>History (5 terakhir)</h4>
+          <div id="historyList"><div class="small">Belum ada riwayat</div></div>
+        </div>
+
+        <div class="memory-row">
+          <div class="memory-buttons">
+            <button class="btn memory" data-mem="M+" id="mPlus">M+</button>
+            <button class="btn memory" data-mem="M-" id="mMinus">M-</button>
+            <button class="btn memory" data-mem="MR" id="mRec">MR</button>
+            <button class="btn memory" data-mem="MC" id="mClear">MC</button>
+          </div>
+
+          <div class="memory-display">
+            Mem: <span id="memVal">0</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: keypad -->
+      <div class="right-panel">
+        <button class="btn clear" id="clearAll">C</button>
+        <button class="btn clear" id="clearEntry">CE</button>
+        <button class="btn" id="backspace">⌫</button>
+        <button class="btn op" data-op="÷">÷</button>
+
+        <button class="btn" data-num="7">7</button>
+        <button class="btn" data-num="8">8</button>
+        <button class="btn" data-num="9">9</button>
+        <button class="btn op" data-op="×">×</button>
+
+        <button class="btn" data-num="4">4</button>
+        <button class="btn" data-num="5">5</button>
+        <button class="btn" data-num="6">6</button>
+        <button class="btn op" data-op="-">−</button>
+
+        <button class="btn" data-num="1">1</button>
+        <button class="btn" data-num="2">2</button>
+        <button class="btn" data-num="3">3</button>
+        <button class="btn op" data-op="+">+</button>
+
+        <button class="btn" data-num="0" style="grid-column: span 2;">0</button>
+        <button class="btn" id="dot">.</button>
+        <button class="btn equals" id="equals">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
